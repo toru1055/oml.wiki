@@ -14,8 +14,9 @@
 
 ## parserパッケージ
 ### `FeatureParser <Interface>`
-* 入力されたテキストから特徴ベクトルを生成するパーサー
-* pluginで様々なパーサーを追加できるようにする
+入力されたテキストから特徴ベクトルを生成するパーサー
+
+pluginで様々なパーサーを追加できるようにする
 
 * Method
  * `Array<Feature> parse(String s)`
