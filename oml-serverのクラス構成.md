@@ -11,7 +11,6 @@
  * String k
  * Double v
 * methods
- * static FeatureParser getParser(String parserType)
  * String hashKey()
  * String getKey()
 
@@ -44,6 +43,10 @@
  * pluginで様々なパーサーを追加できるようにする
 * methods
  * Array< Feature > parse(String s)
+
+### FeatureParserFactory < Class >
+* 概要
+ * Typeに合わせてParserの生成
 
 ### FeatureParserBinaryMA < Class >
 * 概要
