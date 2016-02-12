@@ -47,12 +47,14 @@
 ### FeatureParserFactory < Class >
 * 概要
  * Typeに合わせてParserの生成
+* methods
+ * static FeatureParser getParser(String parserType)
 
-### FeatureParserBinaryMA < Class >
+### FeatureParserBinaryMA < Class > implements FeatureParser
 * 概要
  * 形態素解析して、カテゴリカルな特徴量に変換する
 
-### FeatureParserLibSVM < Class >
+### FeatureParserLibSVM < Class > implements FeatureParser
 * 概要
  * LibSVMフォーマットのパーサー
 
