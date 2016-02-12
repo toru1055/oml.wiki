@@ -1,29 +1,29 @@
-# handlerパッケージ
+## handlerパッケージ
 
-# serverパッケージ
+## serverパッケージ
 
-# adminパッケージ
+## adminパッケージ
 
-# inputパッケージ
-## `Feature <Class>`
-### Fields
-* String idx
-* Double val
+## inputパッケージ
+### `Feature <Class>`
+* Fields
+ * String idx
+ * Double val
 
-### Methods
+* Methods
 
-# parserパッケージ
-## `FeatureParser <Interface>`
+## parserパッケージ
+### `FeatureParser <Interface>`
 * 入力されたテキストから特徴ベクトルを生成するパーサー
 * pluginで様々なパーサーを追加できるようにする
 
-### Method
-* `Array<Feature> parse(String s)`
+* Method
+ * `Array<Feature> parse(String s)`
 
-## `FeatureParserMA <Class>`
+### `FeatureParserMA <Class>`
 
-## `FeatureParserLibSVM <Class>`
+### `FeatureParserLibSVM <Class>`
 
-# modelパッケージ
+## modelパッケージ
 
-# mlパッケージ
+## mlパッケージ
