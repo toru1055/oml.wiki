@@ -5,25 +5,35 @@
 ## adminパッケージ
 
 ## inputパッケージ
-### `Feature <Class>`
-* Fields
- * String idx
- * Double val
+### Feature < Class >
+* methods
+ * static FeatureParser getParser(String parserType)
 
-* Methods
+### Label < Interface >
+* methods
+ * void parse(String labelText)
+
+### BinaryClassLabel < Class >
+（２クラス分類用）
+
+### MultiClassLabel < Class >
+（多クラス分類用）
+
+### ScoreLabel < Class >
+（回帰用）
 
 ## parserパッケージ
-### `FeatureParser <Interface>`
+### FeatureParser < Interface >
 入力されたテキストから特徴ベクトルを生成するパーサー
 
 pluginで様々なパーサーを追加できるようにする
 
-* Method
- * `Array<Feature> parse(String s)`
+* methods
+ * Array< Feature > parse(String s)
 
-### `FeatureParserMA <Class>`
+### FeatureParserMA < Class >
 
-### `FeatureParserLibSVM <Class>`
+### FeatureParserLibSVM < Class >
 
 ## modelパッケージ
 
