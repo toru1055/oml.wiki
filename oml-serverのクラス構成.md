@@ -59,5 +59,25 @@
  * LibSVMフォーマットのパーサー
 
 ## modelパッケージ
+### Model < Interface >
+* fields
+ * int labelType
+ * int learnerType
+ * int modelId
+* methods
+ * void save(Learner l)
+ * Learner makeLearner()
+ * Label getLabel()
+
+### ModelFactory < Class >
+* methods
+ * static Model create(int labelType, int learnerType)
+ * static Model read(int modelId)
+
+### ModelBinaryClass < Class > implements Model
+
+### ModelMultiClass < Class > implements Model
+
+### ModelRegression < Class > implements Model
 
 ## mlパッケージ
