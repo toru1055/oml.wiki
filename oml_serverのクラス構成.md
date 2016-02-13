@@ -18,6 +18,12 @@
 * methods
  * void parse(String labelText)
 
+### LabelFactory < Class >
+* fields
+ * static int BINARY_MODE, MULTI_MODE, SCORE_MODE
+* methods
+ * static Label createLabel(int labelMode)
+
 ### BinaryClassLabel < Class >
 * 概要
  * ２クラス分類用のラベル
@@ -61,7 +67,7 @@
 ## modelパッケージ
 ### Model < Interface >
 * fields
- * int labelType
+ * int labelMode
  * int learnerType
  * int modelId
 * methods
@@ -71,13 +77,22 @@
 
 ### ModelFactory < Class >
 * methods
- * static Model create(int labelType, int learnerType)
+ * static Model create(int labelMode, int learnerType)
  * static Model read(int modelId)
 
-### ModelBinaryClass < Class > implements Model
+### BinaryClassModel < Class > implements Model
 
-### ModelMultiClass < Class > implements Model
+### MultiClassModel < Class > implements Model
 
-### ModelRegression < Class > implements Model
+### RegressionModel < Class > implements Model
 
 ## mlパッケージ
+### Learner < Interface >
+* methods
+ * void train(Label label, Array< Feature > features)
+ * Label predict(Array< Feature > features)
+ * Double scoring(Array< Feature > features)
+
+### BinaryClassierSGD < Class >
+
+### MultiClassierPA1 < Class >
