@@ -28,7 +28,7 @@
 * 概要
  * ２クラス分類用のラベル
 * fields
- * String label
+ * Boolean label
 
 ### MultiClassLabel < Class >
 * 概要
