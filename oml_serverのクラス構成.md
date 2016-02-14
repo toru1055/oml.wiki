@@ -82,7 +82,7 @@
  * void save()
  * Label createLabelInstance()
 
-### AbstractLearner < Class >
+### BaseLearner < AbstractClass >
 * fields
  * int labelMode
  * int modelId
@@ -91,7 +91,7 @@
  * void saveAttributes()
  * abstract void saveModel()
 
-### AbstractBinaryClassifier < Class >
+### BaseBinaryClassifier < AbstractClass >
 * methods
  * void saveModel()
 
