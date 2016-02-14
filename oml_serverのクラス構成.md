@@ -72,7 +72,7 @@
  * static int PA1_TYPE = 2
 * methods
  * static Learner createLearner(String labelMode, String learnerType)
- * static Learner read(int modelId)
+ * static Learner readLearner(int modelId)
 
 ### Learner < Interface >
 * methods
@@ -80,7 +80,7 @@
  * Label predict(Array< Feature > features)
  * Double scoring(Array< Feature > features)
  * void save()
- * Label makeLabelInstance()
+ * Label createLabelInstance()
 
 ### AbstractLearner < Class >
 * fields
