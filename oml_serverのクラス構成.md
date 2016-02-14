@@ -23,6 +23,7 @@
  * static int BINARY_MODE, MULTI_MODE, SCORE_MODE
 * methods
  * static Label createLabel(int labelMode)
+ * static Label createLabel(String labelMode)
 
 ### BinaryClassLabel < Class >
 * 概要
@@ -66,19 +67,32 @@
 
 ## mlパッケージ
 ### LearnerFactory < Class >
+* fields
+ * static int SGD_TYPE = 1
+ * static int PA1_TYPE = 2
 * methods
- * static Learner createLearner(int labelMode, int learnerType)
+ * static Learner createLearner(String labelMode, String learnerType)
  * static Learner read(int modelId)
 
 ### Learner < Interface >
-* fields for abstract class
- * int labelMode
- * int modelId
 * methods
  * void train(Label label, Array< Feature > features)
  * Label predict(Array< Feature > features)
  * Double scoring(Array< Feature > features)
  * void save()
+
+### AbstractLearner < Class >
+* fields
+ * int labelMode
+ * int modelId
+ * int learnerType
+* methods
+ * void saveAttributes()
+ * abstract void saveModel()
+
+### AbstractBinaryClassifier < Class >
+* methods
+ * void saveModel()
 
 ### BinaryClassierSGD < Class >
 
