@@ -80,6 +80,7 @@
  * Label predict(Array< Feature > features)
  * Double scoring(Array< Feature > features)
  * void save()
+ * Label makeLabelInstance()
 
 ### AbstractLearner < Class >
 * fields
