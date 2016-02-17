@@ -1,5 +1,6 @@
 ## serverパッケージ
 * １スレッドの処理
+
 ### BatchRunnable
 ### TrainBatchRunnable
 ### PredictBatchRunnable
