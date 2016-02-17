@@ -1,8 +1,26 @@
-## handlerパッケージ
-
 ## serverパッケージ
+* １スレッドの処理
+### BatchRunnable
+### TrainBatchRunnable
+### PredictBatchRunnable
+
+### OnlineRunnable
+### TrainOnlineRunnable
+### PredictOnlineRunnable
 
 ## adminパッケージ
+### ServerExecutor
+* ソケットを受け取ってスレッドを生成する
+
+### ModelCreator < Class >
+* 概要
+ * mainを含むモデル作成を実行するクラス
+
+### PathManager < Class >
+* methods
+ * public static void init: ディレクトリ作成などの初期化
+ * public static String modelFile(String modelId): モデルファイル名を取得
+ * public static String attributesFile(String modelId): 属性ファイル名を取得
 
 ## inputパッケージ
 ### Feature < Class >
