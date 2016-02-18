@@ -10,12 +10,13 @@
  * Learner learner
  * FeatureParser featureParser
 * methods
+ * public BatchServerRunnable(Socket socket)
  * public void run
  * * バッチ処理における入出力などの共通処理。終了判定とか。
  * * モデルIDの読み取りやFeatureParserもここでやる。
  * String execLine(String line)
  * * jsonを受け取って、jsonで返す 
- * * json: {"label" => "true", "feature" => "1:0.1 2:0.5 3:0.7"}
+ * * json: {"label" => "true", "features" => "1:0.1 2:0.5 3:0.7"}
  * * 子クラスの処理に必要なFieldを、json objectから読み取って埋める
  * abstract Label exec(Label label, List<Feature> features): 子クラスで特有の処理を実装する
 
