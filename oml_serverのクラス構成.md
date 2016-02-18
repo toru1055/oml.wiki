@@ -1,7 +1,7 @@
 ## serviceパッケージ
 * １スレッドの処理. Runnableを実装する
 
-### BatchServiceRunnable < AbstractClass >
+### BatchService < AbstractClass >
 * 概要
  * １回の接続で複数の命令を実行する
  * 終了判定を入れる
@@ -10,7 +10,7 @@
  * Learner learner
  * FeatureParser featureParser
 * methods
- * public BatchServiceRunnable(Socket socket)
+ * public BatchService(Socket socket)
  * public void run
  * * バッチ処理における入出力などの共通処理。終了判定とか。
  * * モデルIDの読み取りやFeatureParserもここでやる。
@@ -20,19 +20,19 @@
  * * 子クラスの処理に必要なFieldを、json objectから読み取って埋める
  * abstract Label exec(Label label, List<Feature> features): 子クラスで特有の処理を実装する
 
-### TrainBatchServiceRunnable < Class >
+### TrainBatchService < Class >
 * methods
  * Label exec(Label label, List<Feature> features): Learner.trainを呼び出す
  * * return null
 
-### PredictBatchServiceRunnable < Class >
+### PredictBatchService < Class >
  * Label exec(Label label, List<Feature> features): Learner.predictを呼び出す
 
-### OnlineServiceRunnable < AbstractClass >
+### OnlineService < AbstractClass >
 
-### TrainOnlineServiceRunnable < Class >
+### TrainOnlineService < Class >
 
-### PredictOnlineServiceRunnable < Class >
+### PredictOnlineService < Class >
 
 ## adminパッケージ
 ### ServerExecutor
