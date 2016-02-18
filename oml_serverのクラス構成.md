@@ -14,15 +14,18 @@
  * * バッチ処理における入出力などの共通処理。終了判定とか。
  * * モデルIDの読み取りやFeatureParserもここでやる。
  * String execLine(String line)
- * * jsonを受け取って、jsonで返す
+ * * jsonを受け取って、jsonで返す 
+ * * json: {"label" => "true", "feature" => "1:0.1 2:0.5 3:0.7"}
  * * 子クラスの処理に必要なFieldを、json objectから読み取って埋める
- * abstract void exec(): 子クラス特有の処理
+ * abstract Label exec(Label label, List<Feature> features): 子クラスで特有の処理を実装する
 
 ### TrainBatchServerRunnable < Class >
 * methods
- * String execList(String json): Learner
+ * Label exec(Label label, List<Feature> features): Learner.trainを呼び出す
+ * * return null
 
 ### PredictBatchServerRunnable < Class >
+ * Label exec(Label label, List<Feature> features): Learner.predictを呼び出す
 
 ### OnlineServerRunnable < AbstractClass >
 
