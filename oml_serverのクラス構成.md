@@ -7,6 +7,7 @@
 * methods
  * public void run: バッチ処理における入出力などの共通処理。終了判定とか。
  * abstract String execLine(String line): jsonを受け取って、jsonで返す。json用のクラスをinputパッケージに作る
+  * ※inputパッケージじゃなくてioパッケージの方が適切だった
 
 ### TrainBatchServerRunnable
 ### PredictBatchServerRunnable
@@ -29,7 +30,7 @@
  * public static String modelFile(String modelId): モデルファイル名を取得
  * public static String attributesFile(String modelId): 属性ファイル名を取得
 
-## inputパッケージ
+## inputパッケージ => ioパッケージの方が適切だった
 ### Feature < Class >
 * fields
  * static int HASH_SIZE = 2^24
