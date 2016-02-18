@@ -8,11 +8,11 @@
 * fileds
  * Socket socket
  * Learner learner
- * Label label
- * Feature feature
  * FeatureParser featureParser
 * methods
- * public void run: バッチ処理における入出力などの共通処理。終了判定とか。モデルIDの読み取りやFeatureParserもここでやる。
+ * public void run
+ * * バッチ処理における入出力などの共通処理。終了判定とか。
+ * * モデルIDの読み取りやFeatureParserもここでやる。
  * String execLine(String line)
  * * jsonを受け取って、jsonで返す
  * * 子クラスの処理に必要なFieldを、json objectから読み取って埋める
