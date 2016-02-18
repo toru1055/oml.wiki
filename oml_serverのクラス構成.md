@@ -1,13 +1,19 @@
 ## serverパッケージ
-* １スレッドの処理
+* １スレッドの処理. Runnableを実装する
 
-### BatchRunnable
-### TrainBatchRunnable
-### PredictBatchRunnable
+### BatchServerRunnable < Abstract Class > implements Runnable
+* fileds
+ * Socket socket
+* methods
+ * public void run: バッチ処理における入出力などの共通処理。終了判定とか。
+ * abstract String execLine(String line): jsonを受け取って、jsonで返す。json用のクラスをinputパッケージに作る
 
-### OnlineRunnable
-### TrainOnlineRunnable
-### PredictOnlineRunnable
+### TrainBatchServerRunnable
+### PredictBatchServerRunnable
+
+### OnlineServerRunnable
+### TrainOnlineServerRunnable
+### PredictOnlineServerRunnable
 
 ## adminパッケージ
 ### ServerExecutor
