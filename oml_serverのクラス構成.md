@@ -48,7 +48,12 @@
  * public static String modelFile(String modelId): モデルファイル名を取得
  * public static String attributesFile(String modelId): 属性ファイル名を取得
 
-## inputパッケージ => ioパッケージの方が適切だった
+## ioパッケージ
+### IOData < Class >
+* fields
+ * String label
+ * String features
+
 ### Feature < Class >
 * fields
  * static int HASH_SIZE = 2^24
