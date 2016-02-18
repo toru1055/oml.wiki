@@ -1,20 +1,34 @@
 ## serverパッケージ
 * １スレッドの処理. Runnableを実装する
 
-### BatchServerRunnable < Abstract Class > implements Runnable
+### BatchServerRunnable < AbstractClass >
+* 概要
+ * １回の接続で複数の命令を実行する
+ * 終了判定を入れる
 * fileds
  * Socket socket
+ * Learner learner
+ * Label label
+ * Feature feature
+ * FeatureParser featureParser
 * methods
- * public void run: バッチ処理における入出力などの共通処理。終了判定とか。
- * abstract String execLine(String line): jsonを受け取って、jsonで返す。json用のクラスをinputパッケージに作る
-  * ※inputパッケージじゃなくてioパッケージの方が適切だった
+ * public void run: バッチ処理における入出力などの共通処理。終了判定とか。モデルIDの読み取りやFeatureParserもここでやる。
+ * String execLine(String line)
+ * * jsonを受け取って、jsonで返す
+ * * 子クラスの処理に必要なFieldを、json objectから読み取って埋める
+ * abstract void exec(): 子クラス特有の処理
 
-### TrainBatchServerRunnable
-### PredictBatchServerRunnable
+### TrainBatchServerRunnable < Class >
+* methods
+ * String execList(String json): Learner
 
-### OnlineServerRunnable
-### TrainOnlineServerRunnable
-### PredictOnlineServerRunnable
+### PredictBatchServerRunnable < Class >
+
+### OnlineServerRunnable < AbstractClass >
+
+### TrainOnlineServerRunnable < Class >
+
+### PredictOnlineServerRunnable < Class >
 
 ## adminパッケージ
 ### ServerExecutor
