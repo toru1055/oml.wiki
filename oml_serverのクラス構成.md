@@ -49,6 +49,14 @@
  * public static String attributesFile(String modelId): 属性ファイル名を取得
 
 ## ioパッケージ
+### InputConfig < Class >
+* fields
+ * Integer modelId
+ * String parser
+* methods
+ * public Learner createLearner
+ * public FeatureParser createParser
+
 ### IOData < Class >
 * fields
  * String label
