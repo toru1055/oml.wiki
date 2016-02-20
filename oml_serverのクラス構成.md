@@ -41,6 +41,7 @@
 ### ModelCreator < Class >
 * 概要
  * mainを含むモデル作成を実行するクラス
+ * `$ oml-server create binary sgd`
 
 ### PathManager < Class >
 * methods
