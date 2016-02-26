@@ -37,6 +37,7 @@
 ## adminパッケージ
 ### ServerExecutor
 * ソケットを受け取ってスレッドを生成する
+* [参考:elrec](https://github.com/toru1055/elrec/blob/master/src/main/java/jp/thotta/elrec/common/AbstractServer.java)
 
 ### ModelCreator < Class >
 * 概要
