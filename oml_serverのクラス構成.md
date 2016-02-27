@@ -36,7 +36,7 @@
 ### PredictOnlineService < Class >
 
 ## adminパッケージ
-### ServerExecutor
+### ServiceRunner < Class >
 * 概要
  * ソケット接続しサービス実行スレッドを生成するプロセス
  * 指定されたモードでプロセスを起動する
