@@ -1,5 +1,6 @@
 ## serviceパッケージ
 * １スレッドの処理. Runnableを実装する
+* 接続済みソケットで生成されるサービス実行スレッド
 
 ### BatchService < AbstractClass >
 * 概要
@@ -36,8 +37,13 @@
 
 ## adminパッケージ
 ### ServerExecutor
-* ソケットを受け取ってスレッドを生成する
+* 概要
+ * ソケット接続しサービス実行スレッドを生成するプロセス
+ * 指定されたモードでプロセスを起動する
 * [参考:elrec](https://github.com/toru1055/elrec/blob/master/src/main/java/jp/thotta/elrec/common/AbstractServer.java)
+* コマンド例
+ * `$ oml-server run train batch`
+ * `$ oml-server run predict online`
 
 ### ModelCreator < Class >
 * 概要
