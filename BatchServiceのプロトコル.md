@@ -14,6 +14,11 @@
 12. Serverは、labelModeを返す
 13. Clientは、labelModeを受け取る（configureでここまでやる）
 14. Clientは、想定したlabelModeと受け取ったlabelModeが一致していることを確認する（checkLabelMode）
-15. Clientは、処理してほしいインスタンス(IOData)を送る
-16. Serverは、受け取ったインスタンスを処理し、結果データ(IOData)を返す
-17. うけとる
+15. OmlClient.train
+ * Clientは、学習データ(IOData)を送る
+ * Serverは、学習データを受け取り学習し、結果を返す
+ * Clientは、結果を受け取る
+16. OmlClient.predict
+ * Clientは、予測対象データ(IOData)を送る
+ * Serverは、予測対象データを受け取り推定し、結果（Label）を返す
+ * Clientは、結果（Label）を受け取る
