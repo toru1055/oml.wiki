@@ -14,3 +14,6 @@
 12. Serverは、labelModeを返す
 13. Clientは、labelModeを受け取る（configureでここまでやる）
 14. Clientは、想定したlabelModeと受け取ったlabelModeが一致していることを確認する（checkLabelMode）
+15. Clientは、処理してほしいインスタンス(IOData)を送る
+16. Serverは、受け取ったインスタンスを処理し、結果データ(IOData)を返す
+17. うけとる
