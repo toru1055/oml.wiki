@@ -1,5 +1,5 @@
 1. ServerExecutor実装(done)
-2. BatchServiceの細かいプロトコルを定義
+2. [BatchServiceの細かいプロトコルを定義](https://github.com/toru1055/oml/wiki/BatchService%E3%81%AE%E3%83%97%E3%83%AD%E3%83%88%E3%82%B3%E3%83%AB)
  * 各通信で、正常時・異常時の挙動を決める
  * テストもそれに合わせて細かく書く
 4. oml-commonリポジトリに切り出す
