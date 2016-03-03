@@ -34,12 +34,15 @@
 13. Clientは、labelModeを受け取る（configureでここまでやる）
 14. Clientは、想定したlabelModeと受け取ったlabelModeが一致していることを確認する（checkLabelMode）
 15. OmlClient.train
- * Clientは、学習データ(IOData)を送る
- * Serverは、学習データを受け取り学習し、結果メッセージを返す
+ * Clientは、学習データのラベルを送る: `label¥ttrue`
+ * Serverは、学習データのラベルを受け取る
+ * Clientは、学習データのfeatureを送る: `features¥t〜〜〜〜〜〜`
+ * Serverは、学習データのfeatureを受け取る
+ * Serverは、学習処理を実施し、結果メッセージを返す: `train_status:ok`
  * Clientは、結果メッセージを受け取る
 16. OmlClient.predict
- * Clientは、予測対象データ(IOData)を送る
- * Serverは、予測対象データを受け取り推定し、結果（Label）を返す
- * Clientは、結果（Label）を受け取る
+ * Clientは、予測対象データのfeatureを送る: `features¥t〜〜〜〜〜〜〜〜`
+ * Serverは、予測対象データを受け取り推定し、結果ラベルを返す: `label¥tfalse`
+ * Clientは、結果ラベルを受け取る
 17. Clientからsocketをクローズする
 18. ServerはInputReaderからのreadが終了したことを確認してサービス終了処理をする
